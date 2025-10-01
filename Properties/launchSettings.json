@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Sept30thdotnet8._02025": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7141",
+      "launchBrowser": false
+    }
+  }
+}
